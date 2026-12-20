@@ -11,7 +11,6 @@ from app.database.session import (
     DatabaseConfig,
     create_db_engine,
 )
-from tests.isolation import get_validated_test_database_url
 
 
 def test_database_config_defaults_and_env_parsing(monkeypatch):
@@ -145,10 +144,10 @@ def test_create_db_engine_applies_env_options_and_single_default_instrumentation
         )
     }
 
-    # Explicit engine on real test URL remains lazy & instruments once
+    # Explicit engine remains lazy & instruments once without connecting
     monkeypatch.undo()
     real_engine = create_db_engine(
-        get_validated_test_database_url("TEST_DATABASE_URL"),
+        "postgresql+psycopg://user:pw@127.0.0.1:5435/vectorforge_test",
         pool_size=2,
         max_overflow=1,
     )
