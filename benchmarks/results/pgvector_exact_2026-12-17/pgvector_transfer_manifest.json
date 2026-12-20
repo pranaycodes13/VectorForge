@@ -1,0 +1,258 @@
+{
+  "executed_at_utc": "2026-12-17T17:00:53.957248+00:00",
+  "batch_size": 250,
+  "total_transferred": 22008,
+  "datasets": [
+    {
+      "collection_name": "bench_tie_fixture",
+      "target_table": "pgvector_experiment.vectors_16",
+      "dimension": 16,
+      "source_count": 8,
+      "destination_count": 8,
+      "converted_vectors": 8,
+      "rejected_vectors": 0,
+      "batches_committed": 1,
+      "batch_size": 250,
+      "min_abs_float32_error": 0.0,
+      "max_abs_float32_error": 0.0,
+      "mean_abs_float32_error": 0.0,
+      "max_relative_float32_error": 0.0,
+      "source_float64_sha256": "40da615f13fe112c9927fd1f2788b92445e95a621dccf3819cc71d6fe5542a9d",
+      "destination_float32_sha256": "0810fca54e854498e287a436570d3a469f72760f88d5e3313a2fad68d0071722"
+    },
+    {
+      "collection_name": "bench_a1_1k_128",
+      "target_table": "pgvector_experiment.vectors_128",
+      "dimension": 128,
+      "source_count": 1000,
+      "destination_count": 1000,
+      "converted_vectors": 1000,
+      "rejected_vectors": 0,
+      "batches_committed": 4,
+      "batch_size": 250,
+      "min_abs_float32_error": 1.011425101657415e-14,
+      "max_abs_float32_error": 1.9247583882275876e-07,
+      "mean_abs_float32_error": 1.712662283548143e-08,
+      "max_relative_float32_error": 5.948810997053548e-08,
+      "source_float64_sha256": "2378c95666f26b225b98089fb7ed6d1301b616cf5ae0058facf09c641c2f0fb6",
+      "destination_float32_sha256": "39e3c575585199f083af27e6b485aeacde691a1f7d477051373b48946cf9d472"
+    },
+    {
+      "collection_name": "bench_a2_5k_128",
+      "target_table": "pgvector_experiment.vectors_128",
+      "dimension": 128,
+      "source_count": 5000,
+      "destination_count": 5000,
+      "converted_vectors": 5000,
+      "rejected_vectors": 0,
+      "batches_committed": 20,
+      "batch_size": 250,
+      "min_abs_float32_error": 3.219646771412954e-15,
+      "max_abs_float32_error": 2.2122821974335238e-07,
+      "mean_abs_float32_error": 1.719845728393071e-08,
+      "max_relative_float32_error": 5.956207648893274e-08,
+      "source_float64_sha256": "0cde464e8d693efef2eeb37576340c290b632a8f0ea9f56657969b406be4b0b1",
+      "destination_float32_sha256": "a212b8ea1ab2dea55267a5017098cf6745932869076af26fcde283bd8f3dc2aa"
+    },
+    {
+      "collection_name": "bench_a3_10k_128",
+      "target_table": "pgvector_experiment.vectors_128",
+      "dimension": 128,
+      "source_count": 10000,
+      "destination_count": 10000,
+      "converted_vectors": 10000,
+      "rejected_vectors": 0,
+      "batches_committed": 40,
+      "batch_size": 250,
+      "min_abs_float32_error": 2.0911549401814167e-15,
+      "max_abs_float32_error": 2.3753438060936105e-07,
+      "mean_abs_float32_error": 1.7180462740648793e-08,
+      "max_relative_float32_error": 5.95877930966588e-08,
+      "source_float64_sha256": "12b60aa98a91fea904255b379200aab36d039c242bb6c6ef06ffe64791625a76",
+      "destination_float32_sha256": "9ae37adaf7825121e8e042c74c3f3927b10e5780a0346debed14b822df279b4c"
+    },
+    {
+      "collection_name": "bench_b1_2k_128",
+      "target_table": "pgvector_experiment.vectors_128",
+      "dimension": 128,
+      "source_count": 2000,
+      "destination_count": 2000,
+      "converted_vectors": 2000,
+      "rejected_vectors": 0,
+      "batches_committed": 8,
+      "batch_size": 250,
+      "min_abs_float32_error": 1.019816148846095e-14,
+      "max_abs_float32_error": 2.1842082453815692e-07,
+      "mean_abs_float32_error": 1.712606637493941e-08,
+      "max_relative_float32_error": 5.9511957482024196e-08,
+      "source_float64_sha256": "2b171acfdb30cecaec30fa62b5e80f87125d20cc1c33436f86f028bf3a2de228",
+      "destination_float32_sha256": "f51bcbf9d14ee4b6b5ecf41ebcf0f05ba1f49a7900ec6ca5de2d57698fb64013"
+    },
+    {
+      "collection_name": "bench_b2_2k_384",
+      "target_table": "pgvector_experiment.vectors_384",
+      "dimension": 384,
+      "source_count": 2000,
+      "destination_count": 2000,
+      "converted_vectors": 2000,
+      "rejected_vectors": 0,
+      "batches_committed": 8,
+      "batch_size": 250,
+      "min_abs_float32_error": 1.0982476728168752e-15,
+      "max_abs_float32_error": 2.3344107713541007e-07,
+      "mean_abs_float32_error": 1.7187892852750936e-08,
+      "max_relative_float32_error": 5.949819299132914e-08,
+      "source_float64_sha256": "7d32caef3803247b64b669dae24522a73f158f188f643cd188e1cf7449ea79a2",
+      "destination_float32_sha256": "a3b776576e0c2baca24608116a55776fda25a27b83bb4e9dcaf3d05f02f21c2d"
+    },
+    {
+      "collection_name": "bench_b3_2k_768",
+      "target_table": "pgvector_experiment.vectors_768",
+      "dimension": 768,
+      "source_count": 2000,
+      "destination_count": 2000,
+      "converted_vectors": 2000,
+      "rejected_vectors": 0,
+      "batches_committed": 8,
+      "batch_size": 250,
+      "min_abs_float32_error": 1.145128405348559e-15,
+      "max_abs_float32_error": 2.3394411119426195e-07,
+      "mean_abs_float32_error": 1.712487156819111e-08,
+      "max_relative_float32_error": 5.9585359836536746e-08,
+      "source_float64_sha256": "5fcd5e4a8c58fd9c47d0d3a146e93c834ed77e934b70001f4e8198f64496b849",
+      "destination_float32_sha256": "7d2eac31c7ce699196995cd91229375247181e14cdc85874859fbb235ed516eb"
+    }
+  ],
+  "destination_db_size_bytes": 31594163,
+  "destination_db_size_pretty": "30 MB",
+  "table_sizes": [
+    {
+      "table": "vectors_128",
+      "table_bytes": 10534912,
+      "index_bytes": 909312,
+      "total_bytes": 11476992
+    },
+    {
+      "table": "vectors_16",
+      "table_bytes": 8192,
+      "index_bytes": 16384,
+      "total_bytes": 32768
+    },
+    {
+      "table": "vectors_384",
+      "table_bytes": 3276800,
+      "index_bytes": 114688,
+      "total_bytes": 3424256
+    },
+    {
+      "table": "vectors_768",
+      "table_bytes": 155648,
+      "index_bytes": 114688,
+      "total_bytes": 8617984
+    }
+  ],
+  "pg_indexes": [
+    {
+      "table": "vectors_128",
+      "index": "vectors_128_pkey",
+      "definition": "CREATE UNIQUE INDEX vectors_128_pkey ON pgvector_experiment.vectors_128 USING btree (collection_name, vector_id)"
+    },
+    {
+      "table": "vectors_16",
+      "index": "vectors_16_pkey",
+      "definition": "CREATE UNIQUE INDEX vectors_16_pkey ON pgvector_experiment.vectors_16 USING btree (collection_name, vector_id)"
+    },
+    {
+      "table": "vectors_384",
+      "index": "vectors_384_pkey",
+      "definition": "CREATE UNIQUE INDEX vectors_384_pkey ON pgvector_experiment.vectors_384 USING btree (collection_name, vector_id)"
+    },
+    {
+      "table": "vectors_768",
+      "index": "vectors_768_pkey",
+      "definition": "CREATE UNIQUE INDEX vectors_768_pkey ON pgvector_experiment.vectors_768 USING btree (collection_name, vector_id)"
+    }
+  ],
+  "runtime_role_verification": {
+    "select_verified": [
+      {
+        "table": "pgvector_experiment.vectors_16",
+        "count": 8
+      },
+      {
+        "table": "pgvector_experiment.vectors_128",
+        "count": 18000
+      },
+      {
+        "table": "pgvector_experiment.vectors_384",
+        "count": 2000
+      },
+      {
+        "table": "pgvector_experiment.vectors_768",
+        "count": 2000
+      }
+    ],
+    "write_denied": [
+      {
+        "table": "pgvector_experiment.vectors_16",
+        "operation": "INSERT",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_16",
+        "operation": "UPDATE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_16",
+        "operation": "DELETE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_128",
+        "operation": "INSERT",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_128",
+        "operation": "UPDATE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_128",
+        "operation": "DELETE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_384",
+        "operation": "INSERT",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_384",
+        "operation": "UPDATE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_384",
+        "operation": "DELETE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_768",
+        "operation": "INSERT",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_768",
+        "operation": "UPDATE",
+        "denied": true
+      },
+      {
+        "table": "pgvector_experiment.vectors_768",
+        "operation": "DELETE",
+        "denied": true
+      }
+    ]
+  }
+}

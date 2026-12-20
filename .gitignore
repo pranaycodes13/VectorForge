@@ -1,0 +1,77 @@
+
+# Python
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ruff_cache/
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.local-staging.example
+secrets/
+.secrets/
+certs/
+
+# TLS Keys and Certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.srl
+*.csr
+*.crt
+
+# Frontend
+node_modules/
+.next/
+out/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test artifacts
+test-results/
+
+# Scanner Binaries, Caches, and Local Reports
+trivy*
+.trivy/
+trivy-cache/
+*vulnerability_report*
+*.cdx.json
+
+# Backups and database/cache recovery archives
+backups/
+*VectorForgeBackups*
+*.sql
+*.dump
+*.backup
+*.dump.tmp
+*.manifest.json
+*.rdb
+*.aof
+dump.rdb
+appendonlydir/

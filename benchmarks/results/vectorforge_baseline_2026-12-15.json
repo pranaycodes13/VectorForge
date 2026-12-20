@@ -1,0 +1,1102 @@
+{
+  "benchmark_run_id": "vfbench_20261217T142334Z_d2de83",
+  "executed_at_utc": "2026-12-17T14:23:35.203065+00:00",
+  "seed": 20261215,
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python_version": "3.13.9",
+    "numpy_version": "2.5.5",
+    "cpu_processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "logical_cores": 4,
+    "physical_cores": 2,
+    "workstation_initial": {
+      "total_ram_mb": 8103.1,
+      "available_ram_mb": 1320.9,
+      "percent_used": 83.7,
+      "free_disk_gb": 27.68
+    },
+    "db_pool_config": {
+      "pool_size": 3,
+      "max_overflow": 2,
+      "pool_timeout": 5.0,
+      "statement_timeout_ms": 30000,
+      "idle_in_transaction_timeout_ms": 60000
+    },
+    "redis_prefix": "vfbench_20261217_9f4a"
+  },
+  "postgres_before": {
+    "database": "vectorforge_benchmark",
+    "size_bytes": 60397235,
+    "size_mb": 57.599,
+    "active_connections": 1,
+    "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+    "alembic_revision": "04e499ce2ac0"
+  },
+  "redis_before": {
+    "redis_version": "7.4.12",
+    "used_memory_bytes": 1740088,
+    "used_memory_human": "1.66M",
+    "dbsize": 0,
+    "benchmark_prefix_key_count": 0
+  },
+  "docker_before": {
+    "vectorforge-postgres": {
+      "mem_usage": "119.6MiB / 3.782GiB",
+      "mem_perc": "3.09%",
+      "cpu_perc": "0.00%"
+    },
+    "vectorforge-redis": {
+      "mem_usage": "4.68MiB / 256MiB",
+      "mem_perc": "1.83%",
+      "cpu_perc": "4.52%"
+    }
+  },
+  "seeding": [
+    {
+      "collection_name": "bench_a1_1k_128",
+      "reused": true,
+      "vector_count": 1000,
+      "dimension": 128,
+      "seed_seconds": 0.0,
+      "scenario_id": "A1",
+      "db_size_mb_after": 57.599
+    },
+    {
+      "collection_name": "bench_a2_5k_128",
+      "reused": true,
+      "vector_count": 5000,
+      "dimension": 128,
+      "seed_seconds": 0.0,
+      "scenario_id": "A2",
+      "db_size_mb_after": 57.599
+    },
+    {
+      "collection_name": "bench_a3_10k_128",
+      "reused": true,
+      "vector_count": 10000,
+      "dimension": 128,
+      "seed_seconds": 0.0,
+      "scenario_id": "A3",
+      "db_size_mb_after": 57.599
+    },
+    {
+      "collection_name": "bench_b1_2k_128",
+      "reused": true,
+      "vector_count": 2000,
+      "dimension": 128,
+      "seed_seconds": 0.0,
+      "scenario_id": "B1",
+      "db_size_mb_after": 57.599
+    },
+    {
+      "collection_name": "bench_b2_2k_384",
+      "reused": true,
+      "vector_count": 2000,
+      "dimension": 384,
+      "seed_seconds": 0.0,
+      "scenario_id": "B2",
+      "db_size_mb_after": 57.599
+    },
+    {
+      "collection_name": "bench_b3_2k_768",
+      "reused": true,
+      "vector_count": 2000,
+      "dimension": 768,
+      "seed_seconds": 0.0,
+      "scenario_id": "B3",
+      "db_size_mb_after": 57.599
+    }
+  ],
+  "tie_breaking_fixture": {
+    "collection_name": "bench_tie_fixture",
+    "k": 6,
+    "expected_ids": [
+      "tie_vec_01",
+      "tie_vec_02",
+      "tie_vec_05",
+      "tie_vec_09",
+      "tie_alt_03",
+      "tie_alt_06"
+    ],
+    "actual_ids": [
+      "tie_vec_01",
+      "tie_vec_02",
+      "tie_vec_05",
+      "tie_vec_09",
+      "tie_alt_03",
+      "tie_alt_06"
+    ],
+    "exact_order_match": true,
+    "recall_at_k": 1.0,
+    "max_distance_diff": 0.0
+  },
+  "scenarios": {
+    "A1": {
+      "group": "vector_count_scaling",
+      "collection_name": "bench_a1_1k_128",
+      "vector_count": 1000,
+      "dimension": 128,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 2.220446049250313e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 359.794,
+        "p50_ms": 408.042,
+        "p95_ms": 636.479,
+        "max_ms": 799.076,
+        "mean_ms": 455.683,
+        "stdev_ms": 117.533,
+        "wall_seconds": 6.8353,
+        "qps": 2.195,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          424.009,
+          374.413,
+          367.527,
+          408.042,
+          389.465,
+          402.204,
+          496.914,
+          799.076,
+          566.794,
+          359.794,
+          512.175,
+          557.132,
+          427.68,
+          380.388,
+          369.626
+        ],
+        "rss_start_mb": 93.75,
+        "rss_peak_mb": 97.98,
+        "rss_end_mb": 93.55,
+        "cpu_time_seconds": 4.4375,
+        "cpu_util_single_core_pct": 64.92,
+        "cpu_util_all_cores_pct": 16.23,
+        "sql_observation": {
+          "sql_ms": 1407.781,
+          "sql_count": 90,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 93.852,
+          "sql_share_of_wall_pct": 20.6
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 3.408,
+        "mean_db_batch_fetch_ms": 172.194,
+        "mean_scoring_and_topk_ms": 225.525,
+        "mean_hydration_ms": 6.723,
+        "mean_total_ms": 413.496,
+        "db_fetch_pct": 41.64,
+        "scoring_topk_pct": 54.54
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.4MiB / 3.782GiB",
+        "mem_perc": "3.13%",
+        "cpu_perc": "4.76%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1263.3,
+        "percent_used": 84.4,
+        "free_disk_gb": 27.67
+      }
+    },
+    "A2": {
+      "group": "vector_count_scaling",
+      "collection_name": "bench_a2_5k_128",
+      "vector_count": 5000,
+      "dimension": 128,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 2.220446049250313e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 1869.167,
+        "p50_ms": 2018.093,
+        "p95_ms": 2167.426,
+        "max_ms": 2170.139,
+        "mean_ms": 2026.351,
+        "stdev_ms": 85.43,
+        "wall_seconds": 30.3953,
+        "qps": 0.493,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          1911.284,
+          2034.741,
+          1948.779,
+          2018.093,
+          1994.762,
+          1869.167,
+          2058.142,
+          1976.24,
+          2166.263,
+          2015.262,
+          1995.525,
+          2071.483,
+          2126.537,
+          2038.845,
+          2170.139
+        ],
+        "rss_start_mb": 105.0,
+        "rss_peak_mb": 109.86,
+        "rss_end_mb": 105.29,
+        "cpu_time_seconds": 21.9062,
+        "cpu_util_single_core_pct": 72.07,
+        "cpu_util_all_cores_pct": 18.02,
+        "sql_observation": {
+          "sql_ms": 5991.149,
+          "sql_count": 150,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 399.41,
+          "sql_share_of_wall_pct": 19.71
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 3.319,
+        "mean_db_batch_fetch_ms": 885.723,
+        "mean_scoring_and_topk_ms": 1111.316,
+        "mean_hydration_ms": 6.81,
+        "mean_total_ms": 2014.421,
+        "db_fetch_pct": 43.97,
+        "scoring_topk_pct": 55.17
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.8MiB / 3.782GiB",
+        "mem_perc": "3.15%",
+        "cpu_perc": "0.09%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1292.9,
+        "percent_used": 84.0,
+        "free_disk_gb": 27.68
+      }
+    },
+    "A3": {
+      "group": "vector_count_scaling",
+      "collection_name": "bench_a3_10k_128",
+      "vector_count": 10000,
+      "dimension": 128,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 2.220446049250313e-16,
+          "within_tolerance": true,
+          "passed": true
+        },
+        "k_50": {
+          "num_queries": 10,
+          "k": 50,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 2.220446049250313e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 3848.841,
+        "p50_ms": 4053.754,
+        "p95_ms": 4258.392,
+        "max_ms": 4279.736,
+        "mean_ms": 4056.798,
+        "stdev_ms": 128.379,
+        "wall_seconds": 60.852,
+        "qps": 0.246,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          3995.923,
+          3966.878,
+          4111.74,
+          3848.841,
+          4249.245,
+          4123.341,
+          3926.08,
+          3956.438,
+          4160.324,
+          4059.807,
+          3898.974,
+          4053.754,
+          4279.736,
+          4029.956,
+          4190.926
+        ],
+        "rss_start_mb": 110.76,
+        "rss_peak_mb": 115.95,
+        "rss_end_mb": 110.35,
+        "cpu_time_seconds": 43.8125,
+        "cpu_util_single_core_pct": 72.0,
+        "cpu_util_all_cores_pct": 18.0,
+        "sql_observation": {
+          "sql_ms": 12034.857,
+          "sql_count": 225,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 802.324,
+          "sql_share_of_wall_pct": 19.78
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 2.747,
+        "mean_db_batch_fetch_ms": 1756.721,
+        "mean_scoring_and_topk_ms": 2354.826,
+        "mean_hydration_ms": 6.517,
+        "mean_total_ms": 4129.701,
+        "db_fetch_pct": 42.54,
+        "scoring_topk_pct": 57.02
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.9MiB / 3.782GiB",
+        "mem_perc": "3.15%",
+        "cpu_perc": "0.11%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1390.4,
+        "percent_used": 82.8,
+        "free_disk_gb": 27.68
+      }
+    },
+    "B1": {
+      "group": "dimension_scaling",
+      "collection_name": "bench_b1_2k_128",
+      "vector_count": 2000,
+      "dimension": 128,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 1.1102230246251565e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 725.087,
+        "p50_ms": 834.987,
+        "p95_ms": 910.181,
+        "max_ms": 963.911,
+        "mean_ms": 832.067,
+        "stdev_ms": 56.416,
+        "wall_seconds": 12.481,
+        "qps": 1.202,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          816.289,
+          887.154,
+          963.911,
+          883.228,
+          821.836,
+          786.132,
+          834.987,
+          836.488,
+          806.893,
+          869.472,
+          785.49,
+          725.087,
+          847.462,
+          776.526,
+          840.047
+        ],
+        "rss_start_mb": 113.85,
+        "rss_peak_mb": 117.78,
+        "rss_end_mb": 117.76,
+        "cpu_time_seconds": 8.8906,
+        "cpu_util_single_core_pct": 71.23,
+        "cpu_util_all_cores_pct": 17.81,
+        "sql_observation": {
+          "sql_ms": 2510.388,
+          "sql_count": 105,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 167.359,
+          "sql_share_of_wall_pct": 20.11
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 3.228,
+        "mean_db_batch_fetch_ms": 347.695,
+        "mean_scoring_and_topk_ms": 433.988,
+        "mean_hydration_ms": 6.756,
+        "mean_total_ms": 797.977,
+        "db_fetch_pct": 43.57,
+        "scoring_topk_pct": 54.39
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.5MiB / 3.782GiB",
+        "mem_perc": "3.14%",
+        "cpu_perc": "0.08%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1335.7,
+        "percent_used": 83.5,
+        "free_disk_gb": 27.68
+      }
+    },
+    "B2": {
+      "group": "dimension_scaling",
+      "collection_name": "bench_b2_2k_384",
+      "vector_count": 2000,
+      "dimension": 384,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 1.1102230246251565e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 2683.865,
+        "p50_ms": 3930.693,
+        "p95_ms": 5429.581,
+        "max_ms": 5576.981,
+        "mean_ms": 3999.87,
+        "stdev_ms": 825.51,
+        "wall_seconds": 59.9981,
+        "qps": 0.25,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          5576.981,
+          4564.173,
+          3551.533,
+          5366.409,
+          4923.106,
+          3960.448,
+          3808.939,
+          3865.824,
+          3385.624,
+          3930.693,
+          4048.038,
+          4047.674,
+          2683.865,
+          3432.948,
+          2851.79
+        ],
+        "rss_start_mb": 133.63,
+        "rss_peak_mb": 147.86,
+        "rss_end_mb": 132.82,
+        "cpu_time_seconds": 36.1719,
+        "cpu_util_single_core_pct": 60.29,
+        "cpu_util_all_cores_pct": 15.07,
+        "sql_observation": {
+          "sql_ms": 14824.266,
+          "sql_count": 105,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 988.284,
+          "sql_share_of_wall_pct": 24.71
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 3.204,
+        "mean_db_batch_fetch_ms": 1235.114,
+        "mean_scoring_and_topk_ms": 1278.38,
+        "mean_hydration_ms": 12.284,
+        "mean_total_ms": 2535.131,
+        "db_fetch_pct": 48.72,
+        "scoring_topk_pct": 50.43
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.9MiB / 3.782GiB",
+        "mem_perc": "3.15%",
+        "cpu_perc": "0.00%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1386.4,
+        "percent_used": 82.9,
+        "free_disk_gb": 27.5
+      }
+    },
+    "B3": {
+      "group": "dimension_scaling",
+      "collection_name": "bench_b3_2k_768",
+      "vector_count": 2000,
+      "dimension": 768,
+      "correctness": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 1.1102230246251565e-16,
+          "within_tolerance": true,
+          "passed": true
+        },
+        "k_50": {
+          "num_queries": 10,
+          "k": 50,
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "duplicate_id_queries": 0,
+          "max_distance_diff": 1.1102230246251565e-16,
+          "within_tolerance": true,
+          "passed": true
+        }
+      },
+      "sequential_k10": {
+        "count": 15,
+        "min_ms": 4619.055,
+        "p50_ms": 4717.033,
+        "p95_ms": 4917.822,
+        "max_ms": 4982.661,
+        "mean_ms": 4740.058,
+        "stdev_ms": 98.402,
+        "wall_seconds": 71.1009,
+        "qps": 0.211,
+        "k": 10,
+        "batch_size": 1000,
+        "warmup_queries": 3,
+        "success_count": 15,
+        "failure_count": 0,
+        "raw_latencies_ms": [
+          4667.415,
+          4685.3,
+          4634.842,
+          4619.055,
+          4708.82,
+          4778.529,
+          4804.791,
+          4673.593,
+          4717.033,
+          4737.563,
+          4673.364,
+          4724.974,
+          4982.661,
+          4890.034,
+          4802.895
+        ],
+        "rss_start_mb": 143.24,
+        "rss_peak_mb": 190.39,
+        "rss_end_mb": 159.79,
+        "cpu_time_seconds": 50.7656,
+        "cpu_util_single_core_pct": 71.4,
+        "cpu_util_all_cores_pct": 17.85,
+        "sql_observation": {
+          "sql_ms": 14751.968,
+          "sql_count": 105,
+          "checkouts": 15,
+          "checkins": 15,
+          "mean_sql_ms_per_query": 983.465,
+          "sql_share_of_wall_pct": 20.75
+        }
+      },
+      "diagnostic_breakdown": {
+        "sample_queries": 5,
+        "mean_lookup_ms": 3.051,
+        "mean_db_batch_fetch_ms": 2035.447,
+        "mean_scoring_and_topk_ms": 2717.808,
+        "mean_hydration_ms": 18.293,
+        "mean_total_ms": 4780.846,
+        "db_fetch_pct": 42.58,
+        "scoring_topk_pct": 56.85
+      },
+      "postgres_snapshot": {
+        "database": "vectorforge_benchmark",
+        "size_bytes": 60397235,
+        "size_mb": 57.599,
+        "active_connections": 2,
+        "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+        "alembic_revision": "04e499ce2ac0"
+      },
+      "postgres_docker_snapshot": {
+        "mem_usage": "121.7MiB / 3.782GiB",
+        "mem_perc": "3.14%",
+        "cpu_perc": "4.48%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1453.4,
+        "percent_used": 82.1,
+        "free_disk_gb": 27.51
+      }
+    }
+  },
+  "topk_scaling": {
+    "k_10": {
+      "count": 8,
+      "min_ms": 3799.726,
+      "p50_ms": 4144.225,
+      "p95_ms": 4437.693,
+      "max_ms": 4527.679,
+      "mean_ms": 4140.236,
+      "stdev_ms": 224.956,
+      "wall_seconds": 33.1219,
+      "qps": 0.242,
+      "k": 10,
+      "batch_size": 1000,
+      "warmup_queries": 2,
+      "success_count": 8,
+      "failure_count": 0,
+      "raw_latencies_ms": [
+        4270.577,
+        4527.679,
+        3899.283,
+        3799.726,
+        4107.729,
+        4234.736,
+        4101.437,
+        4180.721
+      ],
+      "rss_start_mb": 147.88,
+      "rss_peak_mb": 147.9,
+      "rss_end_mb": 147.88,
+      "cpu_time_seconds": 23.5469,
+      "cpu_util_single_core_pct": 71.09,
+      "cpu_util_all_cores_pct": 17.77,
+      "sql_observation": {
+        "sql_ms": 6526.418,
+        "sql_count": 120,
+        "checkouts": 8,
+        "checkins": 8,
+        "mean_sql_ms_per_query": 815.802,
+        "sql_share_of_wall_pct": 19.7
+      }
+    },
+    "k_50": {
+      "count": 8,
+      "min_ms": 3960.453,
+      "p50_ms": 4038.773,
+      "p95_ms": 4317.374,
+      "max_ms": 4381.76,
+      "mean_ms": 4100.062,
+      "stdev_ms": 142.837,
+      "wall_seconds": 32.8005,
+      "qps": 0.244,
+      "k": 50,
+      "batch_size": 1000,
+      "warmup_queries": 2,
+      "success_count": 8,
+      "failure_count": 0,
+      "raw_latencies_ms": [
+        4038.992,
+        4381.76,
+        3988.99,
+        4038.553,
+        4182.269,
+        4011.679,
+        3960.453,
+        4197.799
+      ],
+      "rss_start_mb": 147.89,
+      "rss_peak_mb": 147.91,
+      "rss_end_mb": 147.86,
+      "cpu_time_seconds": 23.4531,
+      "cpu_util_single_core_pct": 71.5,
+      "cpu_util_all_cores_pct": 17.88,
+      "sql_observation": {
+        "sql_ms": 6492.777,
+        "sql_count": 120,
+        "checkouts": 8,
+        "checkins": 8,
+        "mean_sql_ms_per_query": 811.597,
+        "sql_share_of_wall_pct": 19.79
+      }
+    },
+    "k_100": {
+      "count": 8,
+      "min_ms": 3904.586,
+      "p50_ms": 4071.211,
+      "p95_ms": 4263.03,
+      "max_ms": 4338.573,
+      "mean_ms": 4070.959,
+      "stdev_ms": 129.162,
+      "wall_seconds": 32.5677,
+      "qps": 0.246,
+      "k": 100,
+      "batch_size": 1000,
+      "warmup_queries": 2,
+      "success_count": 8,
+      "failure_count": 0,
+      "raw_latencies_ms": [
+        4073.208,
+        4122.736,
+        4012.52,
+        3964.856,
+        4069.215,
+        3904.586,
+        4338.573,
+        4081.975
+      ],
+      "rss_start_mb": 147.86,
+      "rss_peak_mb": 147.88,
+      "rss_end_mb": 147.86,
+      "cpu_time_seconds": 23.0312,
+      "cpu_util_single_core_pct": 70.72,
+      "cpu_util_all_cores_pct": 17.68,
+      "sql_observation": {
+        "sql_ms": 6571.521,
+        "sql_count": 120,
+        "checkouts": 8,
+        "checkins": 8,
+        "mean_sql_ms_per_query": 821.44,
+        "sql_share_of_wall_pct": 20.18
+      }
+    }
+  },
+  "concurrency": {
+    "A2": {
+      "c_1": {
+        "count": 16,
+        "min_ms": 1923.7,
+        "p50_ms": 2061.139,
+        "p95_ms": 2283.985,
+        "max_ms": 2362.452,
+        "mean_ms": 2089.41,
+        "stdev_ms": 118.831,
+        "wall_seconds": 33.4306,
+        "qps": 0.479,
+        "concurrency": 1,
+        "k": 10,
+        "success_count": 16,
+        "failure_count": 0,
+        "rss_start_mb": 147.88,
+        "rss_peak_mb": 147.9,
+        "rss_end_mb": 147.88,
+        "cpu_time_seconds": 24.2188,
+        "sql_observation": {
+          "sql_ms": 6603.855,
+          "sql_count": 160,
+          "checkouts": 16,
+          "checkins": 16
+        }
+      },
+      "c_2": {
+        "count": 16,
+        "min_ms": 3547.376,
+        "p50_ms": 3739.828,
+        "p95_ms": 3932.91,
+        "max_ms": 3948.075,
+        "mean_ms": 3746.005,
+        "stdev_ms": 114.151,
+        "wall_seconds": 30.0235,
+        "qps": 0.533,
+        "concurrency": 2,
+        "k": 10,
+        "success_count": 16,
+        "failure_count": 0,
+        "rss_start_mb": 147.88,
+        "rss_peak_mb": 148.52,
+        "rss_end_mb": 147.42,
+        "cpu_time_seconds": 26.0938,
+        "sql_observation": {
+          "sql_ms": 29919.548,
+          "sql_count": 160,
+          "checkouts": 16,
+          "checkins": 16
+        }
+      }
+    },
+    "B3": {
+      "c_1": {
+        "count": 16,
+        "min_ms": 4527.866,
+        "p50_ms": 4723.95,
+        "p95_ms": 5778.619,
+        "max_ms": 6561.269,
+        "mean_ms": 4892.022,
+        "stdev_ms": 501.768,
+        "wall_seconds": 78.2724,
+        "qps": 0.204,
+        "concurrency": 1,
+        "k": 10,
+        "success_count": 16,
+        "failure_count": 0,
+        "rss_start_mb": 151.39,
+        "rss_peak_mb": 184.35,
+        "rss_end_mb": 147.21,
+        "cpu_time_seconds": 54.4844,
+        "sql_observation": {
+          "sql_ms": 16525.362,
+          "sql_count": 112,
+          "checkouts": 16,
+          "checkins": 16
+        }
+      },
+      "c_2": {
+        "count": 16,
+        "min_ms": 6795.233,
+        "p50_ms": 8887.548,
+        "p95_ms": 11335.713,
+        "max_ms": 11657.067,
+        "mean_ms": 8940.21,
+        "stdev_ms": 1201.144,
+        "wall_seconds": 72.4234,
+        "qps": 0.221,
+        "concurrency": 2,
+        "k": 10,
+        "success_count": 16,
+        "failure_count": 0,
+        "rss_start_mb": 159.48,
+        "rss_peak_mb": 217.38,
+        "rss_end_mb": 150.67,
+        "cpu_time_seconds": 61.0,
+        "sql_observation": {
+          "sql_ms": 64030.07,
+          "sql_count": 112,
+          "checkouts": 16,
+          "checkins": 16
+        }
+      }
+    }
+  },
+  "api_overhead": {
+    "base_url": "http://127.0.0.1:8015",
+    "health": {
+      "status_code": 200,
+      "latency_ms": 2.914,
+      "body": {
+        "status": "ok",
+        "service": "vectorforge"
+      }
+    },
+    "health_ready": {
+      "status_code": 200,
+      "latency_ms": 277.619,
+      "body": {
+        "status": "ready",
+        "checks": {
+          "postgres": "ok",
+          "redis": "ok"
+        }
+      }
+    },
+    "collections_list": {
+      "status_code": 200,
+      "latency_ms": 55.351,
+      "collection_count": 7,
+      "rate_limit_headers": {
+        "limit": "120",
+        "remaining": "119",
+        "reset": "1797518392"
+      }
+    },
+    "invalid_credential_test": {
+      "status_code": 401,
+      "latency_ms": 12.038
+    },
+    "revoked_credential_test": {
+      "status_code": 401,
+      "latency_ms": 12.434
+    },
+    "search_a1": {
+      "count": 5,
+      "min_ms": 408.596,
+      "p50_ms": 459.95,
+      "p95_ms": 465.565,
+      "max_ms": 466.008,
+      "mean_ms": 450.95,
+      "stdev_ms": 23.96,
+      "wall_seconds": 2.2606,
+      "qps": 2.212,
+      "collection_name": "bench_a1_1k_128",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "correct_matches": 5,
+      "raw_latencies_ms": [
+        408.596,
+        466.008,
+        463.796,
+        459.95,
+        456.399
+      ],
+      "last_rate_limit_headers": {
+        "limit": "30",
+        "remaining": "25",
+        "reset": "1797518402"
+      }
+    },
+    "search_a3": {
+      "count": 5,
+      "min_ms": 3880.112,
+      "p50_ms": 3999.311,
+      "p95_ms": 4025.333,
+      "max_ms": 4030.456,
+      "mean_ms": 3982.697,
+      "stdev_ms": 58.799,
+      "wall_seconds": 20.0289,
+      "qps": 0.25,
+      "collection_name": "bench_a3_10k_128",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "correct_matches": 5,
+      "raw_latencies_ms": [
+        4004.839,
+        4030.456,
+        3998.77,
+        3999.311,
+        3880.112
+      ],
+      "last_rate_limit_headers": {
+        "limit": "30",
+        "remaining": "29",
+        "reset": "1797518412"
+      }
+    },
+    "api_process_rss_before_mb": 3.34,
+    "api_process_rss_after_mb": 3.34
+  },
+  "redis_cleanup": {
+    "prefix": "vfbench_20261217_9f4a",
+    "matched_count": 7,
+    "deleted_count": 7,
+    "remaining_count": 0
+  },
+  "tenant_id": "8d5a4971-139b-4b4c-a5d4-f3645f0c6c5e",
+  "redis_before_cleanup": {
+    "redis_version": "7.4.12",
+    "used_memory_bytes": 1738424,
+    "used_memory_human": "1.66M",
+    "dbsize": 7,
+    "benchmark_prefix_key_count": 7
+  },
+  "redis_after": {
+    "redis_version": "7.4.12",
+    "used_memory_bytes": 1736304,
+    "used_memory_human": "1.66M",
+    "dbsize": 0,
+    "benchmark_prefix_key_count": 0
+  },
+  "postgres_after": {
+    "database": "vectorforge_benchmark",
+    "size_bytes": 60397235,
+    "size_mb": 57.599,
+    "active_connections": 3,
+    "postgres_version": "PostgreSQL 17.12 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit",
+    "alembic_revision": "04e499ce2ac0"
+  },
+  "docker_after": {
+    "vectorforge-postgres": {
+      "mem_usage": "123.9MiB / 3.782GiB",
+      "mem_perc": "3.20%",
+      "cpu_perc": "4.46%"
+    },
+    "vectorforge-redis": {
+      "mem_usage": "4.93MiB / 256MiB",
+      "mem_perc": "1.93%",
+      "cpu_perc": "0.43%"
+    }
+  }
+}

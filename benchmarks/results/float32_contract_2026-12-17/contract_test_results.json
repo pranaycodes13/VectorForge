@@ -1,0 +1,106 @@
+{
+  "executed_at_utc": "2026-12-18T08:14:05.408304+00:00",
+  "total": 16,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "time_s": 1.404,
+  "tests": [
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[1]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.34,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[16]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.012,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[128]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.009,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[384]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.011,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[768]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.013,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[1536]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.016,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[4096]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.02,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[8192]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.048,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_dimension_aware_upper_bound_all_operators_finite[16000]",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.054,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_upper_bound_margin_around_m_d",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.022,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_cosine_lower_norm_guard_and_subthreshold_failure",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.036,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_zero_vectors_across_all_metrics",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.008,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_subnormal_underflow_and_strtof_discrepancy",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.018,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_float32_overflow_and_whole_vector_collapse",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.011,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_near_tie_and_exact_tie_breaking_l2_l1_cosine",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.007,
+      "outcome": "passed"
+    },
+    {
+      "name": "test_non_finite_distance_detection_and_max_dimension_16000",
+      "classname": "tests.experiments.test_pgvector_numeric_contract",
+      "time_s": 0.027,
+      "outcome": "passed"
+    }
+  ]
+}

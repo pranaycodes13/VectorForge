@@ -1,0 +1,2343 @@
+{
+  "executed_at_utc": "2026-12-18T08:14:01.601043+00:00",
+  "pgvector_version": "1.0.0",
+  "postgresql_version": "17.12",
+  "upper_bound_formula": "M_D = 0.25 * sqrt(FLT_MAX / D)",
+  "cosine_lower_bound_formula": "max(abs(float32_components)) >= sqrt(FLT_MIN)",
+  "dimension_upper_bounds": {
+    "1": {
+      "bounds": {
+        "dimension": 1,
+        "m_d_f64": 4.6116858809884324e+18,
+        "m_d_f32_nearest": 4.611685743549481e+18,
+        "m_d_f32_safe": 4.611685743549481e+18,
+        "c_099": 4.565568927345672e+18,
+        "below_f32": 4.611685468671574e+18,
+        "above_f32": 4.611686018427388e+18,
+        "theoretical_max_l2_sq": 8.507058158903012e+37,
+        "theoretical_max_cos_norm_sq": 2.126764539725753e+37,
+        "theoretical_max_l1": 9.223371487098962e+18
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 4.565568927345672e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131137927325741e+18,
+              8.337767984784662e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131137854691344e+18
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844419961961655e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844419961961655e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              null
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 4.611685468671574e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370937343082e+18,
+              8.507057144782501e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370937343148e+18
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              null
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 4.611685743549481e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371487098946e+18,
+              8.507058158902981e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371487098962e+18
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267645397257454e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267645397257454e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              null
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 4.611686018427388e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223372036854776e+18,
+              8.507059173023462e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223372036854776e+18
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              null
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "16": {
+      "bounds": {
+        "dimension": 16,
+        "m_d_f64": 1.1529214702471081e+18,
+        "m_d_f32_nearest": 1.1529214358873702e+18,
+        "m_d_f32_safe": 1.1529214358873702e+18,
+        "c_099": 1.141392231836418e+18,
+        "below_f32": 1.1529213671678935e+18,
+        "above_f32": 1.152921504606847e+18,
+        "theoretical_max_l2_sq": 8.507058158903012e+37,
+        "theoretical_max_cos_norm_sq": 2.126764539725753e+37,
+        "theoretical_max_l1": 3.6893485948395848e+19
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 1.141392231836418e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131137927325741e+18,
+              8.337767984784662e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.6524551418765378e+19
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844419961961655e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844419961961655e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 1.1529213671678935e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370937343082e+18,
+              8.507057144782501e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.6893483749372592e+19
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 1.1529214358873702e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371487098946e+18,
+              8.507058158902981e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.6893485948395848e+19
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267645397257454e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267645397257454e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 1.152921504606847e+18,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223372036854776e+18,
+              8.507059173023462e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.6893488147419103e+19
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "128": {
+      "bounds": {
+        "dimension": 128,
+        "m_d_f64": 4.076192948936472e+17,
+        "m_d_f32_nearest": 4.0761930006554214e+17,
+        "m_d_f32_safe": 4.076192657058038e+17,
+        "c_099": 4.035430668639928e+17,
+        "below_f32": 4.076192313460654e+17,
+        "above_f32": 4.0761930006554214e+17,
+        "theoretical_max_l2_sq": 8.507057447656379e+37,
+        "theoretical_max_cos_norm_sq": 2.1267643619140948e+37,
+        "theoretical_max_l1": 1.0435053202068577e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 4.035430668639928e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131137094362313e+18,
+              8.337766463603942e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0330704270936821e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844416159009855e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844416159009855e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 4.076192313460654e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370937343082e+18,
+              8.507057144782501e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0435052322459274e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267642861956253e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 4.076192657058038e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0435052322459274e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 4.0761930006554214e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0435052322459274e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "384": {
+      "bounds": {
+        "dimension": 384,
+        "m_d_f64": 2.353391096337327e+17,
+        "m_d_f32_nearest": 2.3533910803192218e+17,
+        "m_d_f32_safe": 2.3533910803192218e+17,
+        "c_099": 2.3298572365175194e+17,
+        "below_f32": 2.35339090852053e+17,
+        "above_f32": 2.3533912521179136e+17,
+        "theoretical_max_l2_sq": 8.507058550158449e+37,
+        "theoretical_max_cos_norm_sq": 2.1267646375396123e+37,
+        "theoretical_max_l1": 1.8074043496851623e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 2.3298572365175194e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131140426215568e+18,
+              8.337772548326823e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.7893306215282455e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844431370817058e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844431370817058e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 2.35339090852053e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223368463441293e+18,
+              8.50705258124034e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.8074043057046972e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.126763145310085e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.126763145310085e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 2.3533910803192218e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370112709226e+18,
+              8.507055623601781e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.8074043057046972e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267639059004452e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267639059004452e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 2.3533912521179136e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223370112709226e+18,
+              8.507055623601781e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.8074044816265576e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267639059004452e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267639059004452e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "768": {
+      "bounds": {
+        "dimension": 768,
+        "m_d_f64": 1.6640988030041674e+17,
+        "m_d_f32_nearest": 1.6640988227305472e+17,
+        "m_d_f32_safe": 1.6640986509318554e+17,
+        "c_099": 1.6474577142441574e+17,
+        "below_f32": 1.6640984791331635e+17,
+        "above_f32": 1.6640988227305472e+17,
+        "theoretical_max_l2_sq": 8.507057111142055e+37,
+        "theoretical_max_cos_norm_sq": 2.1267642777855137e+37,
+        "theoretical_max_l1": 2.5560555278313298e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 1.6474577142441574e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131139870906777e+18,
+              8.337771534206343e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.53049276209484e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844428835515857e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844428835515857e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 1.6640984791331635e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.22337423587777e+18,
+              8.507063229505382e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.5560570231671436e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267658073763456e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267658073763456e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 1.6640986509318554e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.22337423587777e+18,
+              8.507063229505382e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.5560570231671436e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267658073763456e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267658073763456e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 1.6640988227305472e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.22337533538907e+18,
+              8.507065257746343e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.5560570231671436e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267663144365857e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267663144365857e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "1536": {
+      "bounds": {
+        "dimension": 1536,
+        "m_d_f64": 1.1766955481686635e+17,
+        "m_d_f32_nearest": 1.1766955401596109e+17,
+        "m_d_f32_safe": 1.1766955401596109e+17,
+        "c_099": 1.1649286182587597e+17,
+        "below_f32": 1.176695454260265e+17,
+        "above_f32": 1.1766956260589568e+17,
+        "theoretical_max_l2_sq": 8.507058550158449e+37,
+        "theoretical_max_cos_norm_sq": 2.1267646375396123e+37,
+        "theoretical_max_l1": 3.6148086993703246e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 1.1649286182587597e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131127931759591e+18,
+              8.337749730616019e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.578667224399746e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844374326540047e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844374326540047e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 1.176695454260265e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.22336434027017e+18,
+              8.507044975336739e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.614812833534045e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267612438341848e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267612438341848e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 1.1766955401596109e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223364890026426e+18,
+              8.507045989457219e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.614812833534045e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267614973643048e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267614973643048e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 1.1766956260589568e+17,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223364890026426e+18,
+              8.507045989457219e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              3.614812833534045e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267614973643048e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267614973643048e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "4096": {
+      "bounds": {
+        "dimension": 4096,
+        "m_d_f64": 7.205759189044426e+16,
+        "m_d_f32_nearest": 7.205758974296064e+16,
+        "m_d_f32_safe": 7.205758974296064e+16,
+        "c_099": 7.133701448977613e+16,
+        "below_f32": 7.205758544799334e+16,
+        "above_f32": 7.205759403792794e+16,
+        "theoretical_max_l2_sq": 8.507058158903012e+37,
+        "theoretical_max_cos_norm_sq": 2.126764539725753e+37,
+        "theoretical_max_l1": 5.9029577517433356e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 7.133701448977613e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131148200535103e+18,
+              8.337786746013546e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              5.843907116379207e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844466865033864e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844466865033864e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 7.205758544799334e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              5.9029577517433356e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 7.205758974296064e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              5.9029577517433356e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 7.205759403792794e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223372036854776e+18,
+              8.507059173023462e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              5.902958103587057e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267647932558654e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "8192": {
+      "bounds": {
+        "dimension": 8192,
+        "m_d_f64": 5.09524118617059e+16,
+        "m_d_f32_nearest": 5.095241250819277e+16,
+        "m_d_f32_safe": 5.095240821322547e+16,
+        "c_099": 5.04428833579991e+16,
+        "below_f32": 5.095240391825818e+16,
+        "above_f32": 5.095241250819277e+16,
+        "theoretical_max_l2_sq": 8.507057447656379e+37,
+        "theoretical_max_cos_norm_sq": 2.1267643619140948e+37,
+        "theoretical_max_l1": 8.348042561654861e+20
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 5.04428833579991e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131149033497518e+18,
+              8.337788267194266e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              8.264526825002484e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844470667985665e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844470667985665e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 5.095240391825818e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              8.347935601163711e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 5.095240821322547e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              8.347935601163711e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 5.095241250819277e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223371761976865e+18,
+              8.5070586659632215e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              8.347935601163711e+20
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1267646664908054e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    },
+    "16000": {
+      "bounds": {
+        "dimension": 16000,
+        "m_d_f64": 3.645857809290913e+16,
+        "m_d_f32_nearest": 3.64585772164055e+16,
+        "m_d_f32_safe": 3.64585772164055e+16,
+        "c_099": 3.609399032754995e+16,
+        "below_f32": 3.645857292143821e+16,
+        "above_f32": 3.64585815113728e+16,
+        "theoretical_max_l2_sq": 8.507058256925456e+37,
+        "theoretical_max_cos_norm_sq": 2.126764564231364e+37,
+        "theoretical_max_l1": 1.1666744709249761e+21
+      },
+      "probes": {
+        "0.99_M_D": {
+          "magnitude_f32": 3.609399032754995e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.131205952415861e+18,
+              8.337892214543485e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.1550252485827824e+21
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.0844730536358711e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.0844730536358711e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "below_M_D": {
+          "magnitude_f32": 3.645857292143821e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223458348113711e+18,
+              8.50721838993885e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.1666869679741374e+21
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "M_D": {
+          "magnitude_f32": 3.64585772164055e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223458348113711e+18,
+              8.50721838993885e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.1666869679741374e+21
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        },
+        "above_M_D": {
+          "magnitude_f32": 3.64585815113728e+16,
+          "l2_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              9.223458348113711e+18,
+              8.50721838993885e+37
+            ],
+            "error": null
+          },
+          "l1_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.1666869679741374e+21
+            ],
+            "error": null
+          },
+          "cosine_same": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              0.0,
+              2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_opposite": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              2.0,
+              -2.1268045974847126e+37
+            ],
+            "error": null
+          },
+          "cosine_orthogonal": {
+            "accepted": true,
+            "finite": true,
+            "values": [
+              1.0
+            ],
+            "error": null
+          },
+          "all_operators_finite": true
+        }
+      }
+    }
+  },
+  "cosine_lower_bound": {
+    "flt_min_normal": 1.1754943508222875e-38,
+    "sqrt_flt_min_f64": 1.0842021724855044e-19,
+    "sqrt_flt_min_f32": 1.0842021724855044e-19,
+    "cases": {
+      "exact_zero": {
+        "max_abs_f32": 0.0,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": false,
+          "values": [
+            "nan",
+            "nan",
+            0.0,
+            0.0,
+            0.0
+          ],
+          "error": null
+        }
+      },
+      "far_below_subnormal_45deg_bogus_inf_clamp": {
+        "max_abs_f32": 1.401298464324817e-45,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.401298464324817e-45,
+            1.981735293180747e-45,
+            0.0
+          ],
+          "error": null
+        }
+      },
+      "far_below_subnormal_ortho_nan": {
+        "max_abs_f32": 1.401298464324817e-45,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": false,
+          "values": [
+            "nan",
+            "nan",
+            0.0,
+            1.981735293180747e-45,
+            0.0
+          ],
+          "error": null
+        }
+      },
+      "multiple_subnormals_16d": {
+        "max_abs_f32": 1.401298464324817e-43,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            2.2420775429197073e-42,
+            5.605193857299268e-43,
+            0.0
+          ],
+          "error": null
+        }
+      },
+      "near_subnormal_norm_sq_root": {
+        "max_abs_f32": 1.871696033254608e-23,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.871696033254608e-23,
+            1.871696033254608e-23,
+            0.0
+          ],
+          "error": null
+        }
+      },
+      "just_below_threshold": {
+        "max_abs_f32": 1.0842021078620191e-19,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.0842021078620191e-19,
+            1.0842021078620191e-19,
+            1.1754942106924411e-38
+          ],
+          "error": null
+        }
+      },
+      "neg_just_below_threshold": {
+        "max_abs_f32": 1.0842021078620191e-19,
+        "meets_cosine_lower_guard": false,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            2.0,
+            -1.0,
+            -1.0842021078620191e-19,
+            1.0842021078620191e-19,
+            1.1754942106924411e-38
+          ],
+          "error": null
+        }
+      },
+      "at_threshold": {
+        "max_abs_f32": 1.0842021724855044e-19,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.0842021724855044e-19,
+            1.0842021724855044e-19,
+            1.1754943508222875e-38
+          ],
+          "error": null
+        }
+      },
+      "neg_at_threshold": {
+        "max_abs_f32": 1.0842021724855044e-19,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            2.0,
+            -1.0,
+            -1.0842021724855044e-19,
+            1.0842021724855044e-19,
+            1.1754943508222875e-38
+          ],
+          "error": null
+        }
+      },
+      "above_threshold": {
+        "max_abs_f32": 1.0842023017324751e-19,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.0842023017324751e-19,
+            1.0842023017324751e-19,
+            1.1754946310819804e-38
+          ],
+          "error": null
+        }
+      },
+      "self_at_threshold": {
+        "max_abs_f32": 1.0842021724855044e-19,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.1754943508222875e-38,
+            1.0842021724855044e-19,
+            1.1754943508222875e-38
+          ],
+          "error": null
+        }
+      },
+      "mixed_normal_and_subnormal": {
+        "max_abs_f32": 1.0,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "error": null
+        }
+      },
+      "mixed_threshold_and_subnormal": {
+        "max_abs_f32": 1.0842021724855044e-19,
+        "meets_cosine_lower_guard": true,
+        "pgvector": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0,
+            1.0,
+            1.0842021724855044e-19,
+            1.0842021724855044e-19,
+            1.1754943508222875e-38
+          ],
+          "error": null
+        }
+      }
+    }
+  },
+  "component_underflow_overflow": {
+    "scalar_boundary_parser_checks": [
+      {
+        "label": "zero_pos",
+        "float64": 0.0,
+        "numpy_float32": 0.0,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "zero_neg",
+        "float64": -0.0,
+        "numpy_float32": -0.0,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            -0.0
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "flt_min_normal",
+        "float64": 1.1754943508222875e-38,
+        "numpy_float32": 1.1754943508222875e-38,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.1754943508222875e-38
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "next_below_flt_min_normal",
+        "float64": 1.1754943508222874e-38,
+        "numpy_float32": 1.1754943508222875e-38,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.1754943508222875e-38
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "flt_true_min",
+        "float64": 1.401298464324817e-45,
+        "numpy_float32": 1.401298464324817e-45,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.401298464324817e-45
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "next_above_flt_true_min",
+        "float64": 1.4012984643248174e-45,
+        "numpy_float32": 1.401298464324817e-45,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.401298464324817e-45
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "half_true_min_even_to_zero",
+        "float64": 7.006492321624085e-46,
+        "numpy_float32": 0.0,
+        "nonzero_rounds_to_zero": true,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "below_half_true_min",
+        "float64": 6.8663624751916035e-46,
+        "numpy_float32": 0.0,
+        "nonzero_rounds_to_zero": true,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            0.0
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "above_half_true_min",
+        "float64": 7.146622168056567e-46,
+        "numpy_float32": 1.401298464324817e-45,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.401298464324817e-45
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "one_point_5_true_min_even",
+        "float64": 2.1019476964872256e-45,
+        "numpy_float32": 2.802596928649634e-45,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            1.401298464324817e-45
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": false
+      },
+      {
+        "label": "neg_half_true_min_even_to_zero",
+        "float64": -7.006492321624085e-46,
+        "numpy_float32": -0.0,
+        "nonzero_rounds_to_zero": true,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            -0.0
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "neg_above_half_true_min",
+        "float64": -7.146622168056567e-46,
+        "numpy_float32": -1.401298464324817e-45,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            -1.401298464324817e-45
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "flt_max",
+        "float64": 3.4028234663852886e+38,
+        "numpy_float32": 3.4028234663852886e+38,
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": false,
+        "pgvector_strtof": {
+          "accepted": true,
+          "finite": true,
+          "values": [
+            3.4028234663852886e+38
+          ],
+          "error": null
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "above_flt_max_1e39",
+        "float64": 1e+39,
+        "numpy_float32": "inf",
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": true,
+        "pgvector_strtof": {
+          "accepted": false,
+          "finite": false,
+          "values": null,
+          "error": "DataError"
+        },
+        "numpy_matches_pgvector_parser": true
+      },
+      {
+        "label": "neg_above_flt_max",
+        "float64": -1e+39,
+        "numpy_float32": "-inf",
+        "nonzero_rounds_to_zero": false,
+        "is_overflow": true,
+        "pgvector_strtof": {
+          "accepted": false,
+          "finite": false,
+          "values": null,
+          "error": "DataError"
+        },
+        "numpy_matches_pgvector_parser": true
+      }
+    ]
+  },
+  "near_zero_and_max_dim": {
+    "near_zero_l2_l1_collapse": {
+      "euclidean": {
+        "ordered_ids": [
+          "vec_a_farther_f64",
+          "vec_b_closer_f64"
+        ],
+        "distances": [
+          0.0,
+          0.0
+        ],
+        "distinct_f64_collapsed_to_zero": true
+      },
+      "manhattan": {
+        "ordered_ids": [
+          "vec_a_farther_f64",
+          "vec_b_closer_f64"
+        ],
+        "distances": [
+          0.0,
+          0.0
+        ],
+        "distinct_f64_collapsed_to_zero": true
+      }
+    },
+    "max_dimension_16000": {
+      "accepted": true,
+      "finite": true,
+      "values": [
+        16000.0,
+        6.219216762692881e-06,
+        4.6117034084487464e+16,
+        5.833336895374885e+18
+      ],
+      "error": null
+    },
+    "over_max_dimension_16001": {
+      "accepted": false,
+      "finite": false,
+      "values": null,
+      "error": "OperationalError"
+    }
+  }
+}

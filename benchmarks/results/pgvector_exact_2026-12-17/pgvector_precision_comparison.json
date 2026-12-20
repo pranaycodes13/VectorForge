@@ -1,0 +1,247 @@
+{
+  "executed_at_utc": "2026-12-17T17:02:10.484397+00:00",
+  "seed": 20261215,
+  "edge_cases_and_tie_fixture": {
+    "tie_fixture": {
+      "vectorforge_ids": [
+        "tie_vec_01",
+        "tie_vec_02",
+        "tie_vec_05",
+        "tie_vec_09",
+        "tie_alt_03",
+        "tie_alt_06",
+        "tie_alt_08",
+        "tie_opp_04"
+      ],
+      "pgvector_ids": [
+        "tie_vec_01",
+        "tie_vec_02",
+        "tie_vec_05",
+        "tie_vec_09",
+        "tie_alt_03",
+        "tie_alt_06",
+        "tie_alt_08",
+        "tie_opp_04"
+      ],
+      "exact_order_match": true,
+      "max_abs_diff": 0.0
+    },
+    "operator_edge_cases": {
+      "identical_cosine": 0.0,
+      "orthogonal_cosine": 1.0,
+      "opposite_cosine": 2.0,
+      "small_1e_20_cosine": 0.0,
+      "underflow_1e_200_to_float32_zero_cosine": "nan",
+      "zero_vector_pgvector_exact_result": "nan",
+      "zero_vector_vectorforge_result": "VectorValidationError: Cosine distance is undefined for zero vectors",
+      "nan_rejected": "DataError",
+      "inf_rejected": "DataError"
+    }
+  },
+  "scenarios": {
+    "A1": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 3.446467122802943e-08,
+          "max_rel_distance_diff": 4.627539754706683e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 3.262663272884936e-08,
+          "max_rel_distance_diff": 4.4086807319584046e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    },
+    "A2": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 5.2350228152420186e-08,
+          "max_rel_distance_diff": 8.303865025839784e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 5.353461740575938e-08,
+          "max_rel_distance_diff": 7.544395702487768e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    },
+    "A3": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 7.410808855468076e-08,
+          "max_rel_distance_diff": 1.0358846659051741e-07
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 7.186524886293455e-08,
+          "max_rel_distance_diff": 1.0045342012435014e-07
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      },
+      "k_50": {
+        "num_queries": 10,
+        "k": 50,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 7.410808855468076e-08,
+          "max_rel_distance_diff": 1.0358846659051741e-07
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 7.186524886293455e-08,
+          "max_rel_distance_diff": 1.0045342012435014e-07
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    },
+    "B1": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 4.097429595617541e-08,
+          "max_rel_distance_diff": 5.370780709630854e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 4.23001527138922e-08,
+          "max_rel_distance_diff": 5.54456981635566e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    },
+    "B2": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 3.968182338276449e-08,
+          "max_rel_distance_diff": 4.5936659977548036e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 3.9303397425527464e-08,
+          "max_rel_distance_diff": 4.549858471201585e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    },
+    "B3": {
+      "k_10": {
+        "num_queries": 10,
+        "k": 10,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 2.3384418845751043e-08,
+          "max_rel_distance_diff": 2.6249614995846144e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 2.5032666939317494e-08,
+          "max_rel_distance_diff": 2.809981606106761e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      },
+      "k_50": {
+        "num_queries": 10,
+        "k": 50,
+        "pgvector_vs_float64_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 2.7726096529789857e-08,
+          "max_rel_distance_diff": 3.032382327029288e-08
+        },
+        "pgvector_vs_float32_oracle": {
+          "min_recall": 1.0,
+          "mean_recall": 1.0,
+          "exact_order_matches": 10,
+          "queries_with_rank_changes": 0,
+          "max_abs_distance_diff": 2.756479600130035e-08,
+          "max_rel_distance_diff": 3.014741008996929e-08
+        },
+        "float32_oracle_vs_float64_oracle": {
+          "exact_order_matches": 10,
+          "queries_with_quantization_inversions": 0
+        }
+      }
+    }
+  }
+}

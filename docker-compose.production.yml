@@ -1,0 +1,120 @@
+name: vectorforge-production
+
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: vectorforge-api:${VECTORFORGE_IMAGE_TAG:-0.1.0}
+    container_name: vectorforge-api
+    restart: unless-stopped
+    read_only: true
+    init: true
+    mem_limit: 512m
+    cpus: 1.0
+    pids_limit: 128
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    expose:
+      - "8010"
+    volumes:
+      - ${DATABASE_URL_SECRET_FILE:?DATABASE_URL_SECRET_FILE is required}:/run/secrets/database_url:ro
+      - ${VECTORFORGE_REDIS_URL_SECRET_FILE:?VECTORFORGE_REDIS_URL_SECRET_FILE is required}:/run/secrets/redis_url:ro
+      - ${POSTGRES_CA_FILE:?POSTGRES_CA_FILE is required}:/run/secrets/postgres_ca.crt:ro
+      - ${REDIS_CA_FILE:?REDIS_CA_FILE is required}:/run/secrets/redis_ca.crt:ro
+    environment:
+      VECTORFORGE_ENVIRONMENT: ${VECTORFORGE_ENVIRONMENT:-production}
+      VECTORFORGE_ALLOW_LOCAL_REDIS_DEFAULT: "false"
+      DATABASE_URL_FILE: /run/secrets/database_url
+      VECTORFORGE_REDIS_URL_FILE: /run/secrets/redis_url
+      VECTORFORGE_ALLOWED_HOSTS: ${VECTORFORGE_ALLOWED_HOSTS:?VECTORFORGE_ALLOWED_HOSTS is required}
+      VECTORFORGE_CORS_ORIGINS: ${VECTORFORGE_CORS_ORIGINS:-}
+      VECTORFORGE_DOCS_ENABLED: ${VECTORFORGE_DOCS_ENABLED:-false}
+      VECTORFORGE_TRUSTED_PROXY_CIDRS: ${VECTORFORGE_TRUSTED_PROXY_CIDRS:?VECTORFORGE_TRUSTED_PROXY_CIDRS must be configured}
+      FORWARDED_ALLOW_IPS: ${VECTORFORGE_TRUSTED_PROXY_CIDRS:?VECTORFORGE_TRUSTED_PROXY_CIDRS must be configured}
+      VECTORFORGE_PREAUTH_IP_HASH_SECRET: ${VECTORFORGE_PREAUTH_IP_HASH_SECRET:?VECTORFORGE_PREAUTH_IP_HASH_SECRET must be configured}
+      VECTORFORGE_PREAUTH_RATE_LIMIT_CAPACITY: ${VECTORFORGE_PREAUTH_RATE_LIMIT_CAPACITY:-300}
+      VECTORFORGE_PREAUTH_RATE_LIMIT_REFILL_PER_SECOND: ${VECTORFORGE_PREAUTH_RATE_LIMIT_REFILL_PER_SECOND:-5.0}
+      VECTORFORGE_READINESS_TIMEOUT_SECONDS: ${VECTORFORGE_READINESS_TIMEOUT_SECONDS:-5.0}
+      VECTORFORGE_MONITOR_INTERVAL_SECONDS: ${VECTORFORGE_MONITOR_INTERVAL_SECONDS:-15.0}
+      VECTORFORGE_DB_POOL_SIZE: ${VECTORFORGE_DB_POOL_SIZE:-5}
+      VECTORFORGE_DB_MAX_OVERFLOW: ${VECTORFORGE_DB_MAX_OVERFLOW:-5}
+      VECTORFORGE_DB_POOL_TIMEOUT_SECONDS: ${VECTORFORGE_DB_POOL_TIMEOUT_SECONDS:-30.0}
+      VECTORFORGE_DB_STATEMENT_TIMEOUT_MS: ${VECTORFORGE_DB_STATEMENT_TIMEOUT_MS:-15000}
+      VECTORFORGE_DB_IDLE_IN_TRANSACTION_TIMEOUT_MS: ${VECTORFORGE_DB_IDLE_IN_TRANSACTION_TIMEOUT_MS:-30000}
+      VECTORFORGE_RATE_LIMIT_TENANT_CAPACITY: ${VECTORFORGE_RATE_LIMIT_TENANT_CAPACITY:-300}
+      VECTORFORGE_RATE_LIMIT_TENANT_REFILL: ${VECTORFORGE_RATE_LIMIT_TENANT_REFILL:-5.0}
+      VECTORFORGE_RATE_LIMIT_KEY_CAPACITY: ${VECTORFORGE_RATE_LIMIT_KEY_CAPACITY:-120}
+      VECTORFORGE_RATE_LIMIT_KEY_REFILL: ${VECTORFORGE_RATE_LIMIT_KEY_REFILL:-2.0}
+      VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_CAPACITY: ${VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_CAPACITY:-60}
+      VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_REFILL: ${VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_REFILL:-1.0}
+      VECTORFORGE_RATE_LIMIT_KEY_SEARCH_CAPACITY: ${VECTORFORGE_RATE_LIMIT_KEY_SEARCH_CAPACITY:-30}
+      VECTORFORGE_RATE_LIMIT_KEY_SEARCH_REFILL: ${VECTORFORGE_RATE_LIMIT_KEY_SEARCH_REFILL:-0.5}
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; r = urllib.request.urlopen('http://127.0.0.1:8010/health', timeout=3); raise SystemExit(0 if r.status == 200 else 1)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    networks:
+      - vectorforge_internal
+
+  caddy:
+    image: caddy:2.11.7-alpine@sha256:e70b164da81ef698b3ad19af799ea6086ce6d9e48ed4079eb9fe26f6fbf14ee5
+    container_name: vectorforge-caddy
+    restart: unless-stopped
+    read_only: true
+    mem_limit: 128m
+    cpus: 0.5
+    pids_limit: 64
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN is required}
+      ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL is required}
+    volumes:
+      - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      - vectorforge_internal
+
+networks:
+  vectorforge_internal:
+    driver: bridge
+
+volumes:
+  caddy_data:
+  caddy_config:

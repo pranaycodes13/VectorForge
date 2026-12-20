@@ -1,0 +1,184 @@
+{
+  "benchmark_run_id": "vfbench_20261217T154455Z_75759c",
+  "executed_at_utc": "2026-12-17T15:44:55.696813+00:00",
+  "workstation_initial": {
+    "total_ram_mb": 8103.1,
+    "available_ram_mb": 1097.1,
+    "percent_used": 86.5,
+    "free_disk_gb": 29.92
+  },
+  "docker_before": {
+    "vectorforge-postgres": {
+      "mem_usage": "148.2MiB / 3.782GiB",
+      "mem_perc": "3.83%",
+      "cpu_perc": "0.00%"
+    },
+    "vectorforge-redis": {
+      "mem_usage": "4.68MiB / 256MiB",
+      "mem_perc": "1.83%",
+      "cpu_perc": "0.41%"
+    }
+  },
+  "docker_after": {
+    "vectorforge-postgres": {
+      "mem_usage": "153.5MiB / 3.782GiB",
+      "mem_perc": "3.96%",
+      "cpu_perc": "0.00%"
+    },
+    "vectorforge-redis": {
+      "mem_usage": "4.73MiB / 256MiB",
+      "mem_perc": "1.85%",
+      "cpu_perc": "4.07%"
+    }
+  },
+  "scenarios_rss": {
+    "A1": {
+      "rss_start_mb": 94.25,
+      "rss_peak_mb": 98.86,
+      "rss_end_mb": 94.28,
+      "postgres_docker": {
+        "mem_usage": "150.9MiB / 3.782GiB",
+        "mem_perc": "3.90%",
+        "cpu_perc": "5.06%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 956.2,
+        "percent_used": 88.2,
+        "free_disk_gb": 29.92
+      }
+    },
+    "A2": {
+      "rss_start_mb": 105.0,
+      "rss_peak_mb": 113.11,
+      "rss_end_mb": 106.82,
+      "postgres_docker": {
+        "mem_usage": "150.9MiB / 3.782GiB",
+        "mem_perc": "3.90%",
+        "cpu_perc": "4.85%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1050.8,
+        "percent_used": 87.0,
+        "free_disk_gb": 29.91
+      }
+    },
+    "A3": {
+      "rss_start_mb": 112.53,
+      "rss_peak_mb": 119.68,
+      "rss_end_mb": 112.92,
+      "postgres_docker": {
+        "mem_usage": "151.4MiB / 3.782GiB",
+        "mem_perc": "3.91%",
+        "cpu_perc": "0.59%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1043.3,
+        "percent_used": 87.1,
+        "free_disk_gb": 29.92
+      }
+    },
+    "B1": {
+      "rss_start_mb": 113.02,
+      "rss_peak_mb": 119.62,
+      "rss_end_mb": 117.44,
+      "postgres_docker": {
+        "mem_usage": "151.2MiB / 3.782GiB",
+        "mem_perc": "3.91%",
+        "cpu_perc": "0.00%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1051.6,
+        "percent_used": 87.0,
+        "free_disk_gb": 29.92
+      }
+    },
+    "B2": {
+      "rss_start_mb": 130.44,
+      "rss_peak_mb": 151.14,
+      "rss_end_mb": 134.77,
+      "postgres_docker": {
+        "mem_usage": "151.1MiB / 3.782GiB",
+        "mem_perc": "3.90%",
+        "cpu_perc": "0.01%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 1055.5,
+        "percent_used": 87.0,
+        "free_disk_gb": 29.92
+      }
+    },
+    "B3": {
+      "rss_start_mb": 162.23,
+      "rss_peak_mb": 203.57,
+      "rss_end_mb": 175.97,
+      "postgres_docker": {
+        "mem_usage": "151.4MiB / 3.782GiB",
+        "mem_perc": "3.91%",
+        "cpu_perc": "0.01%"
+      },
+      "workstation_after": {
+        "total_ram_mb": 8103.1,
+        "available_ram_mb": 893.6,
+        "percent_used": 89.0,
+        "free_disk_gb": 29.92
+      }
+    }
+  },
+  "concurrency_rss": {
+    "A2": {
+      "c_1": {
+        "rss_start_mb": 136.5,
+        "rss_peak_mb": 136.52,
+        "rss_end_mb": 136.35
+      },
+      "c_2": {
+        "rss_start_mb": 136.35,
+        "rss_peak_mb": 142.36,
+        "rss_end_mb": 139.32
+      }
+    },
+    "B3": {
+      "c_1": {
+        "rss_start_mb": 150.87,
+        "rss_peak_mb": 196.46,
+        "rss_end_mb": 145.82
+      },
+      "c_2": {
+        "rss_start_mb": 155.01,
+        "rss_peak_mb": 245.52,
+        "rss_end_mb": 148.82
+      }
+    }
+  },
+  "api_worker_rss": {
+    "before": {
+      "launcher_pid": 13528,
+      "launcher_rss_mb": 3.33,
+      "workers": [
+        {
+          "pid": 124,
+          "name": "python.exe",
+          "rss_mb": 89.81
+        }
+      ],
+      "worker_rss_total_mb": 89.81
+    },
+    "after": {
+      "launcher_pid": 13528,
+      "launcher_rss_mb": 3.33,
+      "workers": [
+        {
+          "pid": 124,
+          "name": "python.exe",
+          "rss_mb": 108.12
+        }
+      ],
+      "worker_rss_total_mb": 108.12
+    }
+  }
+}

@@ -1,0 +1,1516 @@
+{
+  "executed_at_utc": "2026-12-17T18:01:36.759934+00:00",
+  "float32_limits": {
+    "max": 3.4028234663852886e+38,
+    "min_normal": 1.1754943508222875e-38,
+    "true_min_subnormal": 1.401298464324817e-45,
+    "eps": 1.1920928955078125e-07,
+    "max_ulp": 2.028240960365167e+31
+  },
+  "group_a_ordinary": [
+    {
+      "float64": 0.0,
+      "float32": 0.0,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 1.0,
+      "float32": 1.0,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": -1.0,
+      "float32": -1.0,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 0.1,
+      "float32": 0.10000000149011612,
+      "abs_error": 1.4901161138336505e-09,
+      "rel_error": 1.4901161138336505e-08,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": -0.1,
+      "float32": -0.10000000149011612,
+      "abs_error": 1.4901161138336505e-09,
+      "rel_error": 1.4901161138336505e-08,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 3.0,
+      "float32": 3.0,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 1e-10,
+      "float32": 1.000000013351432e-10,
+      "abs_error": 1.3351431923585892e-18,
+      "rel_error": 1.3351431923585892e-08,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 1e-20,
+      "float32": 9.999999682655225e-21,
+      "abs_error": 3.1734477406256483e-28,
+      "rel_error": 3.1734477406256485e-08,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    },
+    {
+      "float64": 1e-30,
+      "float32": 1.0000000031710769e-30,
+      "abs_error": 3.171076767634631e-39,
+      "rel_error": 3.1710767676346304e-09,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false
+    }
+  ],
+  "group_b_normal_range": [
+    {
+      "float64": 3.4028234663852886e+38,
+      "float32": 3.4028234663852886e+38,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[3.4028235e+38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 3.4028235170913126e+38,
+      "float32": 3.4028234663852886e+38,
+      "abs_error": 5.070602400912918e+30,
+      "rel_error": 1.49011618599815e-08,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max_plus_0.25_ulp",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[3.4028235e+38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 3.4028235677973366e+38,
+      "float32": "inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max_plus_0.5_ulp",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[3.4028235e+38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 3.402823669209385e+38,
+      "float32": "inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max_plus_1.0_ulp",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": -3.4028234663852886e+38,
+      "float32": -3.4028234663852886e+38,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "neg_flt_max",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[-3.4028235e+38]",
+        "error": null
+      }
+    },
+    {
+      "float64": -3.402823669209385e+38,
+      "float32": "-inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "neg_flt_max_minus_1.0_ulp",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": 1.1754943508222875e-38,
+      "float32": 1.1754943508222875e-38,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_min_normal",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1.1754944e-38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 1.1754943508222878e-38,
+      "float32": 1.1754943508222875e-38,
+      "abs_error": 2.61012178719941e-54,
+      "rel_error": 2.2204460492503126e-16,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "nextafter_flt_min_normal_up",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1.1754944e-38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 1.1754943508222874e-38,
+      "float32": 1.1754943508222875e-38,
+      "abs_error": 1.305060893599705e-54,
+      "rel_error": 1.1102230246251568e-16,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "nextafter_flt_min_normal_down",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1.1754944e-38]",
+        "error": null
+      }
+    },
+    {
+      "float64": -1.1754943508222875e-38,
+      "float32": -1.1754943508222875e-38,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "neg_flt_min_normal",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[-1.1754944e-38]",
+        "error": null
+      }
+    }
+  ],
+  "group_c_subnormal_range": [
+    {
+      "float64": 1.401298464324817e-45,
+      "float32": 1.401298464324817e-45,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "flt_true_min",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1e-45]",
+        "error": null
+      }
+    },
+    {
+      "float64": 2.802596928649634e-45,
+      "float32": 2.802596928649634e-45,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "flt_true_min_x2",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[3e-45]",
+        "error": null
+      }
+    },
+    {
+      "float64": 1.401298464324817e-43,
+      "float32": 1.401298464324817e-43,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "flt_true_min_x100",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1.4e-43]",
+        "error": null
+      }
+    },
+    {
+      "float64": 5.877471754111438e-39,
+      "float32": 5.877471754111438e-39,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "flt_min_normal_half",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[5.877472e-39]",
+        "error": null
+      }
+    },
+    {
+      "float64": 7.006492321624085e-46,
+      "float32": 0.0,
+      "abs_error": 7.006492321624085e-46,
+      "rel_error": 1.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": true,
+      "is_nonzero_subnormal": false,
+      "label": "halfway_0.5_true_min_even",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[0]",
+        "error": null
+      }
+    },
+    {
+      "float64": 7.146622168056567e-46,
+      "float32": 1.401298464324817e-45,
+      "abs_error": 6.8663624751916035e-46,
+      "rel_error": 0.9607843137254901,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "above_half_0.51_true_min",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1e-45]",
+        "error": null
+      }
+    },
+    {
+      "float64": 6.8663624751916035e-46,
+      "float32": 0.0,
+      "abs_error": 6.8663624751916035e-46,
+      "rel_error": 1.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": true,
+      "is_nonzero_subnormal": false,
+      "label": "below_half_0.49_true_min",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[0]",
+        "error": null
+      }
+    },
+    {
+      "float64": 2.1019476964872256e-45,
+      "float32": 2.802596928649634e-45,
+      "abs_error": 7.006492321624085e-46,
+      "rel_error": 0.3333333333333333,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "halfway_1.5_true_min_even",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[1e-45]",
+        "error": null
+      }
+    },
+    {
+      "float64": -1.401298464324817e-45,
+      "float32": -1.401298464324817e-45,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "neg_flt_true_min",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[-1e-45]",
+        "error": null
+      }
+    },
+    {
+      "float64": -7.006492321624085e-46,
+      "float32": -0.0,
+      "abs_error": 7.006492321624085e-46,
+      "rel_error": 1.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": true,
+      "is_nonzero_subnormal": false,
+      "label": "neg_halfway_0.5_true_min_even",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[-0]",
+        "error": null
+      }
+    },
+    {
+      "float64": -7.146622168056567e-46,
+      "float32": -1.401298464324817e-45,
+      "abs_error": 6.8663624751916035e-46,
+      "rel_error": 0.9607843137254901,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": true,
+      "label": "neg_above_half_0.51_true_min",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[-1e-45]",
+        "error": null
+      }
+    }
+  ],
+  "group_d_overflow": [
+    {
+      "float64": 3.4028234663852886e+38,
+      "float32": 3.4028234663852886e+38,
+      "abs_error": 0.0,
+      "rel_error": 0.0,
+      "is_finite": true,
+      "is_overflow": false,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max",
+      "pgvector_cast": {
+        "accepted": true,
+        "stored_text": "[3.4028235e+38]",
+        "error": null
+      }
+    },
+    {
+      "float64": 3.403163748731927e+38,
+      "float32": "inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "flt_max_x1.0001",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": 1e+39,
+      "float32": "inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "1e39",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": 1e+200,
+      "float32": "inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "1e200",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": -3.403163748731927e+38,
+      "float32": "-inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "neg_flt_max_x1.0001",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    },
+    {
+      "float64": -1e+200,
+      "float32": "-inf",
+      "abs_error": null,
+      "rel_error": null,
+      "is_finite": false,
+      "is_overflow": true,
+      "nonzero_became_zero": false,
+      "is_nonzero_subnormal": false,
+      "label": "neg_1e200",
+      "pgvector_cast": {
+        "accepted": false,
+        "stored_text": null,
+        "error": "DataError"
+      }
+    }
+  ],
+  "group_e_collapse_and_rank_inversion": {
+    "all_underflow_collapse": {
+      "vector": [
+        1e-50,
+        -1e-60,
+        1e-200
+      ],
+      "float32": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "cosine_against_unit": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean_against_unit": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "partial_underflow": {
+      "vector": [
+        1.0,
+        1e-60,
+        1e-200
+      ],
+      "float32": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cosine_against_shifted": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "partial_overflow": {
+      "vector": [
+        1.0,
+        1e+39,
+        0.0
+      ],
+      "cosine_against_unit": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": false,
+          "error": "DataError"
+        }
+      }
+    },
+    "near_tie_rank_inversion_fixture": {
+      "float64_order": [
+        "cand_z_closer_f64",
+        "cand_a_farther_f64"
+      ],
+      "float64_distances": [
+        1.000000082740371e-09,
+        3.000000026176508e-09
+      ],
+      "pgvector_float32_order": [
+        "cand_a_farther_f64",
+        "cand_z_closer_f64"
+      ],
+      "pgvector_float32_distances": [
+        0.0,
+        0.0
+      ],
+      "rank_inverted_due_to_float32_quantization": true
+    }
+  },
+  "group_f_large_distance_overflow": {
+    "flt_max_1d_opposite": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 6.805646932770577e+38,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 6.805646932770577e+38,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      }
+    },
+    "2e38_128d_opposite": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.9999999999999998,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 4.525483399593904e+39,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 5.12e+40,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      }
+    },
+    "1e20_128d_opposite": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.9999999999999998,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.2627416997969522e+21,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.56e+22,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.5600005016646087e+22,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "1e19_128d_opposite": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.9999999999999998,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.262741699796952e+20,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.56e+21,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.559999713534674e+21,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    }
+  },
+  "step_h_operator_matrix_13x3": {
+    "identical_vectors": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "orthogonal_vectors": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.4142135623730951,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.4142135623730951,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "opposite_vectors": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "zero_query": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "error": "VectorValidationError: Cosine distance is undefined for zero vectors"
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 3.7416573867739413,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 3.7416573867739413,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 6.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 6.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "zero_candidate": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "error": "VectorValidationError: Cosine distance is undefined for zero vectors"
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 3.7416573867739413,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 3.7416573867739413,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 6.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 6.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "small_normal_values": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.5527864045000421,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.5527876578609777,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2e-20,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 2.0000016166031443e-20,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2e-20,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.999999936531045e-20,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "subnormal_values": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 5.605193857299268e-45,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 5.605193857299268e-45,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 5.605193857299268e-45,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "underflow_to_zero": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 1.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "max_finite_float32": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "overflow_conversion": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": false,
+          "error": "DataError"
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1e+39,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": false,
+          "error": "DataError"
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1e+39,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": false,
+          "distance": null,
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": false,
+          "error": "DataError"
+        }
+      }
+    },
+    "high_dim_large_values": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1.9999999999999998,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "nan",
+          "is_finite": false,
+          "is_nan": true,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.262741699796952e+39,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 2.56e+40,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": "inf",
+          "is_finite": false,
+          "is_nan": false,
+          "is_inf": true,
+          "error": null
+        }
+      }
+    },
+    "close_distances": {
+      "cosine": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 5.000444502911705e-13,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 0.0,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "euclidean": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1e-06,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 9.999999980020987e-07,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      },
+      "manhattan": {
+        "vectorforge_float64": {
+          "success": true,
+          "distance": 1e-06,
+          "is_finite": true,
+          "error": null
+        },
+        "pgvector": {
+          "success": true,
+          "distance": 9.999999974752427e-07,
+          "is_finite": true,
+          "is_nan": false,
+          "is_inf": false,
+          "error": null
+        }
+      }
+    },
+    "equal_distance_ties": {
+      "cosine": {
+        "expected_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "pgvector_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "match": true,
+        "distances": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "euclidean": {
+        "expected_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "pgvector_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "match": true,
+        "distances": [
+          2.23606797749979,
+          2.23606797749979,
+          2.23606797749979
+        ]
+      },
+      "manhattan": {
+        "expected_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "pgvector_order": [
+          "tie_id_01",
+          "tie_id_02",
+          "tie_id_03"
+        ],
+        "match": true,
+        "distances": [
+          3.0,
+          3.0,
+          3.0
+        ]
+      }
+    }
+  }
+}

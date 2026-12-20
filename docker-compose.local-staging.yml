@@ -1,0 +1,86 @@
+# VectorForge Zero-Budget Local Staging Compose Configuration
+# Local loopback HTTP rehearsal ONLY (no Caddy, no public TLS, not for internet exposure).
+# Connects directly over the existing 'vectorforge_default' bridge network to
+# 'vectorforge-postgres:5432/vectorforge_staging' and 'vectorforge-redis:6379/2' ('vfstage:*').
+
+name: vectorforge-local-staging
+
+services:
+  api:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: vectorforge-api:${VECTORFORGE_IMAGE_TAG:-local-staging}
+    container_name: vectorforge-api-local-staging
+    restart: "no"
+    read_only: true
+    init: true
+    mem_limit: 512m
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - vectorforge_default
+    ports:
+      - "127.0.0.1:8011:8010"
+    env_file:
+      - path: .env.local-staging
+        required: false
+    environment:
+      VECTORFORGE_ENVIRONMENT: ${VECTORFORGE_ENVIRONMENT:-local}
+      VECTORFORGE_ALLOW_LOCAL_REDIS_DEFAULT: "false"
+      VECTORFORGE_REDIS_KEY_PREFIX: ${VECTORFORGE_REDIS_KEY_PREFIX:-vfstage}
+      VECTORFORGE_ALLOWED_HOSTS: ${VECTORFORGE_ALLOWED_HOSTS:-127.0.0.1,localhost}
+      VECTORFORGE_CORS_ORIGINS: ${VECTORFORGE_CORS_ORIGINS:-}
+      VECTORFORGE_DOCS_ENABLED: ${VECTORFORGE_DOCS_ENABLED:-false}
+      VECTORFORGE_PREAUTH_RATE_LIMIT_CAPACITY: ${VECTORFORGE_PREAUTH_RATE_LIMIT_CAPACITY:-300}
+      VECTORFORGE_PREAUTH_RATE_LIMIT_REFILL_PER_SECOND: ${VECTORFORGE_PREAUTH_RATE_LIMIT_REFILL_PER_SECOND:-5.0}
+      VECTORFORGE_DB_POOL_SIZE: ${VECTORFORGE_DB_POOL_SIZE:-3}
+      VECTORFORGE_DB_MAX_OVERFLOW: ${VECTORFORGE_DB_MAX_OVERFLOW:-2}
+      VECTORFORGE_DB_POOL_TIMEOUT_SECONDS: ${VECTORFORGE_DB_POOL_TIMEOUT_SECONDS:-5.0}
+      VECTORFORGE_DB_STATEMENT_TIMEOUT_MS: ${VECTORFORGE_DB_STATEMENT_TIMEOUT_MS:-30000}
+      VECTORFORGE_DB_IDLE_IN_TRANSACTION_TIMEOUT_MS: ${VECTORFORGE_DB_IDLE_IN_TRANSACTION_TIMEOUT_MS:-60000}
+      VECTORFORGE_READINESS_TIMEOUT_SECONDS: ${VECTORFORGE_READINESS_TIMEOUT_SECONDS:-5.0}
+      VECTORFORGE_MONITOR_INTERVAL_SECONDS: ${VECTORFORGE_MONITOR_INTERVAL_SECONDS:-15.0}
+      VECTORFORGE_RATE_LIMIT_TENANT_CAPACITY: ${VECTORFORGE_RATE_LIMIT_TENANT_CAPACITY:-300}
+      VECTORFORGE_RATE_LIMIT_TENANT_REFILL: ${VECTORFORGE_RATE_LIMIT_TENANT_REFILL:-5.0}
+      VECTORFORGE_RATE_LIMIT_KEY_CAPACITY: ${VECTORFORGE_RATE_LIMIT_KEY_CAPACITY:-120}
+      VECTORFORGE_RATE_LIMIT_KEY_REFILL: ${VECTORFORGE_RATE_LIMIT_KEY_REFILL:-2.0}
+      VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_CAPACITY: ${VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_CAPACITY:-60}
+      VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_REFILL: ${VECTORFORGE_RATE_LIMIT_TENANT_SEARCH_REFILL:-1.0}
+      VECTORFORGE_RATE_LIMIT_KEY_SEARCH_CAPACITY: ${VECTORFORGE_RATE_LIMIT_KEY_SEARCH_CAPACITY:-30}
+      VECTORFORGE_RATE_LIMIT_KEY_SEARCH_REFILL: ${VECTORFORGE_RATE_LIMIT_KEY_SEARCH_REFILL:-0.5}
+    command:
+      [
+        "python",
+        "-m",
+        "uvicorn",
+        "app.main:app",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "8010",
+        "--workers",
+        "1",
+        "--no-access-log",
+        "--no-proxy-headers",
+      ]
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; r = urllib.request.urlopen('http://127.0.0.1:8010/health', timeout=3); raise SystemExit(0 if r.status == 200 else 1)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+networks:
+  vectorforge_default:
+    external: true

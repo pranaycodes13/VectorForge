@@ -1,0 +1,436 @@
+{
+  "metric": "euclidean",
+  "operator": "<->",
+  "executed_at_utc": "2026-12-17T18:01:46.236989+00:00",
+  "datasets": {
+    "A1": {
+      "collection_name": "bench_a1_1k_128",
+      "vector_count": 1000,
+      "dimension": 128,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 7.859848913938094e-07,
+            "max_rel_distance_diff": 5.609912617059602e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 7.810421056575478e-07,
+            "max_rel_distance_diff": 5.5746338288498995e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 9.716055515696098e-08,
+            "max_rel_distance_diff": 7.277414059372369e-09,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "A2": {
+      "collection_name": "bench_a2_5k_128",
+      "vector_count": 5000,
+      "dimension": 128,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 6.207393390411653e-07,
+            "max_rel_distance_diff": 4.827957727074308e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 6.776488064019759e-07,
+            "max_rel_distance_diff": 5.2705855740446516e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.1027268342900243e-07,
+            "max_rel_distance_diff": 8.245105100932394e-09,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "A3": {
+      "collection_name": "bench_a3_10k_128",
+      "vector_count": 10000,
+      "dimension": 128,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 7.89986726701386e-07,
+            "max_rel_distance_diff": 6.40512639429631e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 8.096289185743899e-07,
+            "max_rel_distance_diff": 6.564383137601654e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 9.947451751202152e-08,
+            "max_rel_distance_diff": 7.945302021271874e-09,
+            "invalid_result_count": 0
+          }
+        },
+        "k_50": {
+          "num_queries": 10,
+          "k": 50,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 9.409195698140138e-07,
+            "max_rel_distance_diff": 7.771368003231465e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 9.141162422565685e-07,
+            "max_rel_distance_diff": 7.549990380139031e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.1842714009446809e-07,
+            "max_rel_distance_diff": 9.264275259038568e-09,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "B1": {
+      "collection_name": "bench_b1_2k_128",
+      "vector_count": 2000,
+      "dimension": 128,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 6.88217713928907e-07,
+            "max_rel_distance_diff": 4.903341970650776e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 6.688550922007153e-07,
+            "max_rel_distance_diff": 5.028217320821441e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.5072964565376878e-07,
+            "max_rel_distance_diff": 1.1095317480671444e-08,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "B2": {
+      "collection_name": "bench_b2_2k_384",
+      "vector_count": 2000,
+      "dimension": 384,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 2.120245341075133e-06,
+            "max_rel_distance_diff": 8.153836522265009e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 2.0677010645897553e-06,
+            "max_rel_distance_diff": 7.951766790864554e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.2911414160043932e-07,
+            "max_rel_distance_diff": 5.02019915310883e-09,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    },
+    "B3": {
+      "collection_name": "bench_b3_2k_768",
+      "vector_count": 2000,
+      "dimension": 768,
+      "k_results": {
+        "k_10": {
+          "num_queries": 10,
+          "k": 10,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 3.228123510723435e-06,
+            "max_rel_distance_diff": 8.994883595592716e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 3.202238858079909e-06,
+            "max_rel_distance_diff": 8.922758283196016e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.1377901643072619e-07,
+            "max_rel_distance_diff": 3.025778670627015e-09,
+            "invalid_result_count": 0
+          }
+        },
+        "k_50": {
+          "num_queries": 10,
+          "k": 50,
+          "float32_conversion_totals": {
+            "underflowed_to_zero": 0,
+            "overflowed": 0,
+            "non_finite": 0
+          },
+          "pgvector_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 3.435920888250621e-06,
+            "max_rel_distance_diff": 9.524182496016183e-08,
+            "invalid_result_count": 0
+          },
+          "pgvector_vs_float32_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 3.5155696380684276e-06,
+            "max_rel_distance_diff": 9.744964399788801e-08,
+            "invalid_result_count": 0
+          },
+          "float32_oracle_vs_float64_oracle": {
+            "min_recall": 1.0,
+            "mean_recall": 1.0,
+            "exact_order_matches": 10,
+            "queries_with_rank_changes": 0,
+            "total_pairwise_inversions": 0,
+            "max_abs_distance_diff": 1.5861542834727516e-07,
+            "max_rel_distance_diff": 4.1566494699506455e-09,
+            "invalid_result_count": 0
+          }
+        }
+      },
+      "vectorforge_oracle_spotcheck_q0": {
+        "exact_id_match": true,
+        "max_abs_diff": 0.0
+      }
+    }
+  },
+  "tie_and_zero_controls": {
+    "tie_fixture": {
+      "vectorforge_matches_oracle": true,
+      "pgvector_matches_oracle": true,
+      "ordered_ids_pgvector": [
+        "tie_vec_09",
+        "tie_vec_01",
+        "tie_vec_02",
+        "tie_alt_06",
+        "tie_alt_08",
+        "tie_opp_04",
+        "tie_vec_05",
+        "tie_alt_03"
+      ],
+      "max_abs_diff": 0.0
+    },
+    "zero_query": {
+      "vectorforge": {
+        "accepted": true,
+        "ids": [
+          "tie_alt_06",
+          "tie_alt_08",
+          "tie_opp_04",
+          "tie_vec_09",
+          "tie_vec_01",
+          "tie_vec_02",
+          "tie_vec_05",
+          "tie_alt_03"
+        ],
+        "error": null
+      },
+      "pgvector": {
+        "accepted": true,
+        "non_finite_count": 0,
+        "top3": [
+          [
+            "tie_alt_06",
+            "4.0"
+          ],
+          [
+            "tie_alt_08",
+            "4.0"
+          ],
+          [
+            "tie_opp_04",
+            "4.0"
+          ]
+        ]
+      }
+    }
+  }
+}

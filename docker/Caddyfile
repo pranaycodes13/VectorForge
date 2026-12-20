@@ -1,0 +1,33 @@
+{
+	email {$ACME_EMAIL}
+	servers {
+		protocols h1 h2
+	}
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	@blocked_metrics {
+		path /metrics /metrics/*
+	}
+	handle @blocked_metrics {
+		respond 404
+	}
+
+	handle {
+		header {
+			Strict-Transport-Security "max-age=31536000"
+			X-Content-Type-Options "nosniff"
+			Referrer-Policy "no-referrer"
+			X-Frame-Options "DENY"
+			-Server
+		}
+
+		reverse_proxy api:8010
+	}
+
+	handle_errors {
+		respond "Service unavailable" 502
+	}
+}
