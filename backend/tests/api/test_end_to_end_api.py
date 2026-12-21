@@ -305,9 +305,9 @@ def test_full_api_lifecycle_end_to_end(
 
 
 def test_cross_endpoint_unexpected_error_and_whitespace_validation(
-    isolated_app_factory,
+    e2e_app: FastAPI,
 ):
-    application = isolated_app_factory()
+    application = e2e_app
     application.dependency_overrides[get_current_tenant] = lambda: (
         AuthenticatedTenant(
             tenant_id=uuid.uuid4(),

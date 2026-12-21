@@ -16,6 +16,7 @@ from alembic import command
 from app.api.dependencies import (
     get_auth_session_factory,
     get_db,
+    get_readiness_session_factory,
     get_vector_search_service,
 )
 from app.core.metrics import create_metrics
@@ -112,6 +113,9 @@ def _wire_app(
     application.dependency_overrides[get_db] = _override_get_db
     application.dependency_overrides[get_auth_session_factory] = lambda: (
         _counting_auth_factory
+    )
+    application.dependency_overrides[get_readiness_session_factory] = lambda: (
+        session_factory
     )
     application.dependency_overrides[get_vector_search_service] = lambda: (
         VectorSearchService(session_factory)

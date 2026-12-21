@@ -11,7 +11,7 @@ from app.core.exceptions import AuthenticationError, RateLimitExceededError
 from app.core.metrics import HttpMetrics, get_default_metrics
 from app.core.metrics_middleware import resolve_http_route_template
 from app.core.redis import create_redis_client
-from app.database.session import get_db, get_default_session_factory
+from app.database.session import get_db
 from app.security.models import AuthenticatedTenant
 from app.services.auth_service import AuthService
 from app.services.rate_limit_service import (
@@ -25,6 +25,11 @@ from app.services.search_service import VectorSearchService
 DbSession = Annotated[Session, Depends(get_db)]
 
 _bearer_scheme = HTTPBearer(auto_error=False)
+
+
+def get_default_session_factory() -> sessionmaker[Session] | Callable[[], Session]:
+    """Provide the current shared session factory dynamically."""
+    return db_session.get_default_session_factory()
 
 
 def get_auth_session_factory() -> sessionmaker[Session] | Callable[[], Session]:
@@ -164,6 +169,7 @@ __all__ = [
     "SearchServiceDep",
     "get_auth_session_factory",
     "get_db",
+    "get_default_session_factory",
     "get_readiness_session_factory",
     "get_vector_search_service",
 ]
